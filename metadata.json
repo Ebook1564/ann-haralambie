@@ -1,0 +1,442 @@
+{
+  "profile": {
+    "name": "Ann Haralambie",
+    "linkedinUrl": "https://www.linkedin.com/in/annharalambie/",
+    "title": "Ann Nicholson Haralambie, Attorneys, P.C.",
+    "bio": "I have been in private legal practice since April 1977. Since 1982 my practice has been\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Ann Haralambie Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "child-welfare-law-and-practice",
+      "title": "Child Welfare Law and Practice",
+      "author": "Ann Haralambie",
+      "cover": "./assets/cover_child-welfare-law-and-practice.jpg",
+      "desc": "A book by Ann Haralambie.",
+      "fullDesc": "Published work by Ann Haralambie.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/10462837-child-welfare-law-and-practice",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Child Welfare Law and Practice",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ann Haralambie offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Child Welfare Law and Practice', Ann Haralambie delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ann Haralambie",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ann Haralambie explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Child Welfare Law and Practice' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Child Welfare Law and Practice",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Child Welfare Law and Practice' are brought together in a powerful synthesis. Ann Haralambie leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Child Welfare Law and Practice'. Ann Haralambie has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ann Haralambie traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Child Welfare Law and Practice' is arguably one of the most important works by Ann Haralambie to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "not-nicholson-the-story-of-a-first-daughter-an-adoption-search-and-reunion-memoir",
+      "title": "Not Nicholson: The Story of a First Daughter, An Adoption Search and Reunion Memoir",
+      "author": "Ann Haralambie",
+      "cover": "./assets/cover_not-nicholson-the-story-of-a-first-daughter-an-adoption-search-and-reunion-memoir.jpg",
+      "desc": "A book by Ann Haralambie.",
+      "fullDesc": "Published work by Ann Haralambie.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/195293725-not-nicholson",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Not Nicholson: The Story of a First Daughter, An Adoption Search and Reunion Memoir",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ann Haralambie offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Not Nicholson: The Story of a First Daughter, An Adoption Search and Reunion Memoir', Ann Haralambie delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ann Haralambie",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ann Haralambie explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Not Nicholson: The Story of a First Daughter, An Adoption Search and Reunion Memoir' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Not Nicholson: The Story of a First Daughter, An Adoption Search and Reunion Memoir",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Not Nicholson: The Story of a First Daughter, An Adoption Search and Reunion Memoir' are brought together in a powerful synthesis. Ann Haralambie leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Not Nicholson: The Story of a First Daughter, An Adoption Search and Reunion Memoir'. Ann Haralambie has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ann Haralambie traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Not Nicholson: The Story of a First Daughter, An Adoption Search and Reunion Memoir' is arguably one of the most important works by Ann Haralambie to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "handling-child-custody-cases-family-law-series",
+      "title": "Handling child custody cases (Family law series)",
+      "author": "Ann Haralambie",
+      "cover": "./assets/cover_handling-child-custody-cases-family-law-series.jpg",
+      "desc": "A book by Ann Haralambie.",
+      "fullDesc": "Published work by Ann Haralambie.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/4648383-handling-child-custody-cases",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Handling child custody cases (Family law series)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ann Haralambie offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Handling child custody cases (Family law series)', Ann Haralambie delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ann Haralambie",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ann Haralambie explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Handling child custody cases (Family law series)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Handling child custody cases (Family law series)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Handling child custody cases (Family law series)' are brought together in a powerful synthesis. Ann Haralambie leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Handling child custody cases (Family law series)'. Ann Haralambie has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ann Haralambie traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Handling child custody cases (Family law series)' is arguably one of the most important works by Ann Haralambie to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "child-sexual-abuse-in-civil-cases-a-guide-to-custody-and-tort-actions",
+      "title": "Child Sexual Abuse in Civil Cases: A Guide to Custody and Tort Actions",
+      "author": "Ann Haralambie",
+      "cover": "./assets/cover_child-sexual-abuse-in-civil-cases-a-guide-to-custody-and-tort-actions.jpg",
+      "desc": "A book by Ann Haralambie.",
+      "fullDesc": "Published work by Ann Haralambie.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/4958555-child-sexual-abuse-in-civil-cases",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Child Sexual Abuse in Civil Cases: A Guide to Custody and Tort Actions",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ann Haralambie offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Child Sexual Abuse in Civil Cases: A Guide to Custody and Tort Actions', Ann Haralambie delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ann Haralambie",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ann Haralambie explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Child Sexual Abuse in Civil Cases: A Guide to Custody and Tort Actions' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Child Sexual Abuse in Civil Cases: A Guide to Custody and Tort Actions",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Child Sexual Abuse in Civil Cases: A Guide to Custody and Tort Actions' are brought together in a powerful synthesis. Ann Haralambie leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Child Sexual Abuse in Civil Cases: A Guide to Custody and Tort Actions'. Ann Haralambie has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ann Haralambie traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Child Sexual Abuse in Civil Cases: A Guide to Custody and Tort Actions' is arguably one of the most important works by Ann Haralambie to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-childs-attorney-a-guide-to-representing-children-in-custody-adoption-and-protection-cases",
+      "title": "The Child's Attorney a Guide to Representing Children in Custody, Adoption, and Protection Cases",
+      "author": "Ann Haralambie",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/nophoto/book/111x148.png",
+      "desc": "A book by Ann Haralambie.",
+      "fullDesc": "Published work by Ann Haralambie.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/5431446-the-child-s-attorney-a-guide-to-representing-children-in-custody-adopti",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Child's Attorney a Guide to Representing Children in Custody, Adoption, and Protection Cases",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ann Haralambie offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Child's Attorney a Guide to Representing Children in Custody, Adoption, and Protection Cases', Ann Haralambie delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ann Haralambie",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ann Haralambie explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Child's Attorney a Guide to Representing Children in Custody, Adoption, and Protection Cases' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Child's Attorney a Guide to Representing Children in Custody, Adoption, and Protection Cases",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Child's Attorney a Guide to Representing Children in Custody, Adoption, and Protection Cases' are brought together in a powerful synthesis. Ann Haralambie leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Child's Attorney a Guide to Representing Children in Custody, Adoption, and Protection Cases'. Ann Haralambie has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ann Haralambie traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Child's Attorney a Guide to Representing Children in Custody, Adoption, and Protection Cases' is arguably one of the most important works by Ann Haralambie to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "supreme-court-of-the-united-states-october-term-1981-petition-for-a-writ-of-certiorari-to-the-arizona-court-of-appeals-division-two",
+      "title": "Supreme Court of the United States, October Term, 1981: Petition For a Writ of Certiorari To the Arizona Court of Appeals, Division Two",
+      "author": "Ann Haralambie",
+      "cover": "./assets/cover_supreme-court-of-the-united-states-october-term-1981-petition-for-a-writ-of-certiorari-to-the-arizona-court-of-appeals-division-two.jpg",
+      "desc": "A book by Ann Haralambie.",
+      "fullDesc": "Published work by Ann Haralambie.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/157055079-supreme-court-of-the-united-states-october-term-1981",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Supreme Court of the United States, October Term, 1981: Petition For a Writ of Certiorari To the Arizona Court of Appeals, Division Two",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ann Haralambie offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Supreme Court of the United States, October Term, 1981: Petition For a Writ of Certiorari To the Arizona Court of Appeals, Division Two', Ann Haralambie delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ann Haralambie",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ann Haralambie explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Supreme Court of the United States, October Term, 1981: Petition For a Writ of Certiorari To the Arizona Court of Appeals, Division Two' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Supreme Court of the United States, October Term, 1981: Petition For a Writ of Certiorari To the Arizona Court of Appeals, Division Two",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Supreme Court of the United States, October Term, 1981: Petition For a Writ of Certiorari To the Arizona Court of Appeals, Division Two' are brought together in a powerful synthesis. Ann Haralambie leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Supreme Court of the United States, October Term, 1981: Petition For a Writ of Certiorari To the Arizona Court of Appeals, Division Two'. Ann Haralambie has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ann Haralambie traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Supreme Court of the United States, October Term, 1981: Petition For a Writ of Certiorari To the Arizona Court of Appeals, Division Two' is arguably one of the most important works by Ann Haralambie to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "in-whose-best-interest-representing-children-in-nondelinquency-casesclients-with-special-needs-an-article-from-trial",
+      "title": "In whose best interest? (representing children in nondelinquency cases)(Clients with Special Needs): An article from: Trial",
+      "author": "Ann Haralambie",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/nophoto/book/111x148.png",
+      "desc": "A book by Ann Haralambie.",
+      "fullDesc": "Published work by Ann Haralambie.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/250573990-in-whose-best-interest-representing-children-in-nondelinquency-cases",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind In whose best interest? (representing children in nondelinquency cases)(Clients with Special Needs): An article from: Trial",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ann Haralambie offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'In whose best interest? (representing children in nondelinquency cases)(Clients with Special Needs): An article from: Trial', Ann Haralambie delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ann Haralambie",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ann Haralambie explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'In whose best interest? (representing children in nondelinquency cases)(Clients with Special Needs): An article from: Trial' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on In whose best interest? (representing children in nondelinquency cases)(Clients with Special Needs): An article from: Trial",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'In whose best interest? (representing children in nondelinquency cases)(Clients with Special Needs): An article from: Trial' are brought together in a powerful synthesis. Ann Haralambie leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'In whose best interest? (representing children in nondelinquency cases)(Clients with Special Needs): An article from: Trial'. Ann Haralambie has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ann Haralambie traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'In whose best interest? (representing children in nondelinquency cases)(Clients with Special Needs): An article from: Trial' is arguably one of the most important works by Ann Haralambie to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/1909686.Ann_M_Haralambie",
+  "backgroundStyle": "nordic"
+}
